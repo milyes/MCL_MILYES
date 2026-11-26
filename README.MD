@@ -4,13 +4,9 @@
 
 > **De l’idée à l’empire en 48 heures**
 
-![Logo](logo.png)
-
 ## 🇩🇿 À propos
 
-**MCL_MILYES** est une plateforme algérienne innovante qui permet aux entrepreneurs de transformer une idée en **startup complète et opérationnelle en seulement 48 heures**, grâce à une forge d’agents IA autonomes adaptés au contexte local.
-
----
+**MCL_MILYES** est une plateforme algérienne qui permet aux entrepreneurs de transformer une idée en **startup complète et opérationnelle en seulement 48 heures**, grâce à une forge d’agents IA autonomes adaptés au contexte local.
 
 ## ✨ Fonctionnalités Principales
 
@@ -21,14 +17,28 @@
 - **Interface Bilingue** — Français & Darija
 - **Adaptation Locale** — Bureaucratie, culture et marché algérien
 
----
+## Structure du Projet
 
-## 📁 Structure du Projet
-
-```bash
 MCL_MILYES/
-├── AI_AUTO.py                 # Moteur principal des agents IA
-├── mcl_milyes_logs.json       # Historique des agents créés
-├── README.md
-├── rapport_projet.json
-└── sites/                     # Sites web générés automatiquement
+- AI_AUTO.py
+- mcl_batch_deploy.py
+- index.html
+- README.MD
+- SECURITY.md
+- CHANGELOG.md
+- docs/
+- src/mcldz/
+- tests/
+- run_tests.py
+
+## Tests vérifiés
+
+python3 run_tests.py
+
+Résultat vérifié sur Termux : TOTAL=61 PASS=61 FAIL=0
+Sans pytest, sans dépendance externe.
+
+## Lancement
+
+python3 AI_AUTO.py
+python3 mcl_batch_deploy.py
